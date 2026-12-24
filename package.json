@@ -1,0 +1,21 @@
+{
+  "name": "browser-extension",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --watch",
+    "build": "vite build",
+    "build:chrome": "BROWSER=chrome vite build",
+    "build:firefox": "BROWSER=firefox vite build"
+  },
+  "devDependencies": {
+    "@crxjs/vite-plugin": "^2.0.0-beta.25",
+    "vite": "^5.4.0",
+    "webextension-polyfill": "^0.12.0"
+  },
+  "dependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "vue": "^3.5.26",
+    "webextension-polyfill": "^0.12.0"
+  }
+}

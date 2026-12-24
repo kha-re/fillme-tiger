@@ -1,0 +1,1 @@
+const e=globalThis.browser||globalThis.chrome;var s;(s=e==null?void 0:e.runtime)==null||s.onInstalled.addListener(()=>{console.log("Extension installed")});var l;(l=e==null?void 0:e.runtime)==null||l.onMessage.addListener((o,n,r)=>(console.log("Background received message:",o),!1));
